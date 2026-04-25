@@ -1,0 +1,9 @@
+Análise de Tendências Pré-Lei (2021-2023)
+======================================
+Linhas na base: 62970
+Regiões: ['Centro-Oeste', 'Nordeste', 'Norte', 'Sudeste', 'Sul']
+p-valor da interação ano*hardware: 0.18589692152214643
+Interpretação: Não rejeita paralelismo (p>=0.05).
+
+Observação metodológica:
+A classificação pública/privada e o hardware estão no nível municipal agregado na base atual. Sem chave municipal observável na TIC Domicílios, a maioria dos registros usa imputação regional.

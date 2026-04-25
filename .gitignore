@@ -1,0 +1,30 @@
+# Ambiente virtual
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dados brutos (grandes demais para git — obter via linkage_causal_final.py)
+02_dados/02_0_brutos/
+*.csv
+*.sav
+*.RData
+*.zip
+*.xlsx
+*.ods
+
+# Permitir explicitamente dados intermediários processados e metadados
+!02_dados/02_1_intermediarios/*.parquet
+!02_dados/02_2_metadados/*.json
+
+# Resultados grandes
+*.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

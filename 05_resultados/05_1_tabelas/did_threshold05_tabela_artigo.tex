@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Efeito da Infraestrutura de Hardware sobre Uso Educativo de TIC  (DiD--TWFE, limiar $\geq 0.5$)}
+  \label{tab:did_threshold05}
+  \begin{tabular}{lcccc}
+  \hline\hline
+  & M1 TWFE & M2 TWFE & M3 WLS & M4 Interação \\
+  & simples & controles & individual & hw$\times$celular \\
+  \hline
+  DiD & $0.0174$ & $0.0274$ & $-0.0115^{***}$ & $-0.0079^{**}$ \\
+      & $(0.0189)$ & $(0.0179)$ & $(0.0018)$ & $(0.0031)$ \\
+  DiD$\times$celular & & & & $0.0450^{***}$ \\
+   & & & & $(0.0120)$ \\
+  \hline
+  EF Unidade (região) & Sim & Sim & Sim & Sim \\
+  EF Tempo (ano)      & Sim & Sim & Sim & Sim \\
+  Controles INEP      & Não & Sim & Sim & Sim \\
+  \hline
+  $N$ & 15 & 15 & 62970 & 47033 \\
+  \hline\hline
+  \multicolumn{5}{l}{\footnotesize Erros-padrão robustos (HC / cluster por região). $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.10$.} \\
+  \multicolumn{5}{l}{\footnotesize Limiar teórico: comp./aluno $\geq 0.5$. Tratamento escalonado: Sul (2022), Centro-Oeste (2023).} \\
+  \end{tabular}
+\end{table}

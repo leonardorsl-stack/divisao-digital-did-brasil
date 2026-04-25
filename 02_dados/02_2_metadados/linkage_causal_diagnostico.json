@@ -1,0 +1,65 @@
+{
+    "generated_at": "2026-04-24T23:56:44.758742+00:00",
+    "tic_years": [
+        "2021",
+        "2022",
+        "2023"
+    ],
+    "tic_diagnostics": [
+        {
+            "year": "2021",
+            "tic_file": "02_dados/02_1_brutos/tic_domicilios/2021/tic_domicilios_2021_individuos_base_de_microdados_v1.0.csv",
+            "municipality_source": "QUEST_inference",
+            "quest_inference": {
+                "accepted": false,
+                "strategy": "QUEST[2:9]",
+                "row_match": 0.0012850411689115226,
+                "unique_match": 27,
+                "unique_total": 21011,
+                "length": 7,
+                "start": 2
+            },
+            "municipality_non_null": 0
+        },
+        {
+            "year": "2022",
+            "tic_file": "02_dados/02_1_brutos/tic_domicilios/2022/tic_domicilios_2022_individuos_base_de_microdados_v1.0.csv",
+            "municipality_source": "QUEST_inference",
+            "quest_inference": {
+                "accepted": false,
+                "strategy": "QUEST[0:7]",
+                "row_match": 0.0012567672080433102,
+                "unique_match": 14,
+                "unique_total": 7538,
+                "length": 7,
+                "start": 0
+            },
+            "municipality_non_null": 0
+        },
+        {
+            "year": "2023",
+            "tic_file": "02_dados/02_1_brutos/tic_domicilios/2023/tic_domicilios_2023_individuos_base_de_microdados_v1.0.csv",
+            "municipality_source": "QUEST_inference",
+            "quest_inference": {
+                "accepted": false,
+                "strategy": "QUEST[2:9]",
+                "row_match": 0.0010342720135395609,
+                "unique_match": 22,
+                "unique_total": 21271,
+                "length": 7,
+                "start": 2
+            },
+            "municipality_non_null": 0
+        }
+    ],
+    "rows_output": 62970,
+    "cols_output": 19,
+    "inep_match_status_counts": {
+        "imputacao_regional": 62970
+    },
+    "drop_unmatched_after_imputation": false,
+    "output": {
+        "format": "parquet",
+        "path": "02_dados/02_2_intermediarios/base_longitudinal_causal.parquet"
+    }
+}

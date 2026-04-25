@@ -1,0 +1,154 @@
+{
+    "generated_at": "2026-04-24T19:13:12.536506",
+    "scope": "csv/sav - níveis indivíduo e escola - TIC Domicílios e TIC Educação (2021-2023)",
+    "targets": [
+        {
+            "survey": "tic_domicilios",
+            "level": "individuo",
+            "years": [
+                {
+                    "year": "2021",
+                    "status": "ok",
+                    "csv_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2021/tic_domicilios_2021_individuos_base_de_microdados_v1.0.csv",
+                            "size_bytes": 13243364,
+                            "preview": {
+                                "status": "ok",
+                                "rows_preview": 5,
+                                "cols_preview": 245,
+                                "separator": ";",
+                                "encoding": "latin1"
+                            }
+                        }
+                    ],
+                    "sav_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2021/tic_domicilios_2021_individuos_base_de_microdados_v1.0.sav",
+                            "size_bytes": 5924718,
+                            "preview": {
+                                "status": "warning",
+                                "error": "`Import pyreadstat` failed.  Use pip or conda to install the pyreadstat package.",
+                                "note": "Arquivo existe, mas preview SAV pode depender de backend pyreadstat."
+                            }
+                        }
+                    ],
+                    "accessible": true
+                },
+                {
+                    "year": "2022",
+                    "status": "ok",
+                    "csv_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2022/tic_domicilios_2022_individuos_base_de_microdados_v1.0.csv",
+                            "size_bytes": 20922519,
+                            "preview": {
+                                "status": "ok",
+                                "rows_preview": 5,
+                                "cols_preview": 438,
+                                "separator": ";",
+                                "encoding": "latin1"
+                            }
+                        }
+                    ],
+                    "sav_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2022/tic_domicilios_2022_individuos_base_de_microdados_v1.0.sav",
+                            "size_bytes": 9676158,
+                            "preview": {
+                                "status": "warning",
+                                "error": "`Import pyreadstat` failed.  Use pip or conda to install the pyreadstat package.",
+                                "note": "Arquivo existe, mas preview SAV pode depender de backend pyreadstat."
+                            }
+                        }
+                    ],
+                    "accessible": true
+                },
+                {
+                    "year": "2023",
+                    "status": "ok",
+                    "csv_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2023/tic_domicilios_2023_individuos_base_de_microdados_v1.0.csv",
+                            "size_bytes": 22241179,
+                            "preview": {
+                                "status": "ok",
+                                "rows_preview": 5,
+                                "cols_preview": 454,
+                                "separator": ";",
+                                "encoding": "latin1"
+                            }
+                        }
+                    ],
+                    "sav_files": [
+                        {
+                            "path": "02_dados/02_1_brutos/tic_domicilios/2023/tic_domicilios_2023_individuos_base_de_microdados_v1.0.sav",
+                            "size_bytes": 10297356,
+                            "preview": {
+                                "status": "warning",
+                                "error": "`Import pyreadstat` failed.  Use pip or conda to install the pyreadstat package.",
+                                "note": "Arquivo existe, mas preview SAV pode depender de backend pyreadstat."
+                            }
+                        }
+                    ],
+                    "accessible": true
+                }
+            ]
+        },
+        {
+            "survey": "tic_educacao",
+            "level": "escola",
+            "years": [
+                {
+                    "year": "2021",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                },
+                {
+                    "year": "2022",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                },
+                {
+                    "year": "2023",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                }
+            ]
+        },
+        {
+            "survey": "tic_educacao",
+            "level": "individuo",
+            "years": [
+                {
+                    "year": "2021",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                },
+                {
+                    "year": "2022",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                },
+                {
+                    "year": "2023",
+                    "status": "not_found",
+                    "csv_files": [],
+                    "sav_files": [],
+                    "accessible": false
+                }
+            ]
+        }
+    ],
+    "overall_accessible": false
+}

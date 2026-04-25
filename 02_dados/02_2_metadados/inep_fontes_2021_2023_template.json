@@ -1,0 +1,31 @@
+{
+    "sources": [
+        {
+            "dataset": "censo_escolar",
+            "year": "2021",
+            "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2021.zip",
+            "filename": "microdados_censo_escolar_2021.zip",
+            "sep": ";",
+            "encoding": "latin1",
+            "notes": "Verificar URL oficial vigente do INEP caso o endpoint mude."
+        },
+        {
+            "dataset": "censo_escolar",
+            "year": "2022",
+            "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2022.zip",
+            "filename": "microdados_censo_escolar_2022.zip",
+            "sep": ";",
+            "encoding": "latin1",
+            "notes": "Verificar URL oficial vigente do INEP caso o endpoint mude."
+        },
+        {
+            "dataset": "censo_escolar",
+            "year": "2023",
+            "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2023.zip",
+            "filename": "microdados_censo_escolar_2023.zip",
+            "sep": ";",
+            "encoding": "latin1",
+            "notes": "Verificar URL oficial vigente do INEP caso o endpoint mude."
+        }
+    ]
+}
